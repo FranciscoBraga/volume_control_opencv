@@ -1,10 +1,4 @@
-Aqui está uma proposta completa de `README.md` para o seu projeto. Ele está formatado profissionalmente, explicando como instalar, usar e como o código funciona.
 
-Você pode copiar o código abaixo e salvar como `README.md` na raiz do seu projeto.
-
----
-
-```markdown
 # 🖐️ Controle de Volume por Gestos (Hand Tracking)
 
 Este projeto é uma aplicação de Visão Computacional que permite controlar o volume do sistema (Linux) utilizando gestos com as mãos. O sistema detecta a distância entre o polegar e o dedo indicador para ajustar o volume em tempo real.
